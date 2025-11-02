@@ -1,0 +1,6 @@
+com/installwizard/ProgramLogic/PowerShellExec.class
+com/installwizard/UserInteraction/InstallWindow.class
+com/installwizard/Main.class
+com/installwizard/ProgramLogic/ProgressReporter.class
+com/installwizard/UserInteraction/WizardGreeter.class
+com/installwizard/ProgramLogic/WizardFunctions.class
